@@ -1,0 +1,13 @@
+This document contains a list of papers documenting or using the MancBreastScreen model (or its predecessor the MANC-RISK-SCREEN model)
+
+Papers
+
+Gray E, Donten A, Karssemeijer N, van Gils C, Evans DG, Astley S, et al. Evaluation of a Stratified National Breast Screening Program in the United Kingdom: An Early Model-Based Cost-Effectiveness Analysis. Value in Health. 2017 Sep 1;20(8):1100–9. doi:10.1016/j.jval.2017.04.012 PubMed PMID: 28964442.
+
+Wright SJ, Gray E, Rogers G, Donten A, Payne K. A structured process for the validation of a decision-analytic model: application to a cost-effectiveness model for risk-stratified national breast screening. Appl Health Econ Health Policy. 2024 Jul;22(4):527–42. doi:10.1007/s40258-024-00887-z PubMed PMID: 38755403; PubMed Central PMCID: PMC11178649.
+
+Wright SJ, Hilton J, Rogers G, Gray E, Donten A, McWilliams L, et al. Implementing a Risk-Stratified National Breast Screening Programme in the United Kingdom: A Model-Based Cost-effectiveness Analysis. Cancer Epidemiol Biomarkers Prev. 2026 Sep 2;OF1–11. doi:10.1158/1055-9965.EPI-26-0103
+
+Preprints
+
+Salman M, Egeli A, Humphrey A, Ayaz-Shah A, Hilton J, Beaney T, et al. Protocol of a Community Champion led breast cancer screening intervention for underserved groups. NIHR Open Res. 2026 Nov 10;6:202. doi:10.3310/nihropenres.14454.1
