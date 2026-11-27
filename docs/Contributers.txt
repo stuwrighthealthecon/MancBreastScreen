@@ -1,15 +1,16 @@
 MancBreastScreen is an open access model that is free to use by any research team (as long as they make their resulting code open access!). This means that over
-the years many people have contributed either directly to the model code of indirectly through subject matter advice (for example on breast biology, health psychology
+the years many people have contributed either directly to the model code of indirectly through subject matter advice (for example on breast biology, imaging, health psychology
 etc). The following page recognises those who have made contributions to the model. An individual's inclusion on this list does not imply that they endorse all findings of subsequent
 analyses resulting from the use or adaptation of the model.
 
 Direct Contribution to Code
-Dr Ewan Gray
-Professor Katherine Payne
-Dr Anna Donten
-Dr Stuart Wright
-Gabriel Rogers
-Dr Joe Hilton
-Sol Yates
+Dr Ewan Gray, The University of Manchester
+Professor Katherine Payne, The University of Manchester
+Dr Anna Donten, The University of Manchester
+Dr Stuart Wright, The University of Manchester
+Gabriel Rogers, The University of Manchester
+Dr Joe Hilton, The University of Manchester
+Sol Yates, The University of Manchester
 
 Subject Matter Expertise
+Professor D Gareth Evans, The University of Manchester (Genomics and Breast Cancer Risk)
