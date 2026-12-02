@@ -8,6 +8,8 @@ Wright SJ, Gray E, Rogers G, Donten A, Payne K. A structured process for the val
 
 Wright SJ, Hilton J, Rogers G, Gray E, Donten A, McWilliams L, et al. Implementing a Risk-Stratified National Breast Screening Programme in the United Kingdom: A Model-Based Cost-effectiveness Analysis. Cancer Epidemiol Biomarkers Prev. 2026 Sep 2;OF1–11. doi:10.1158/1055-9965.EPI-26-0103
 
+Zhao F, Sun W, Zhao X, Hu S, Freeman K, Andronis L, Wright S, Yi D, Gao Y. Economic evaluation of AI-assisted automated breast ultrasound for organized breast cancer screening in China: a decision-analytic modelling study (Accepted/In Press). Health Economics Review  
+
 Preprints
 
 Salman M, Egeli A, Humphrey A, Ayaz-Shah A, Hilton J, Beaney T, et al. Protocol of a Community Champion led breast cancer screening intervention for underserved groups. NIHR Open Res. 2026 Nov 10;6:202. doi:10.3310/nihropenres.14454.1
